@@ -10,7 +10,7 @@ import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaA
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
-import { Crop, Flame, Palette, Sparkles } from "lucide-react";
+import { Cheese, ChefHat, Crop, Flame, Palette, Sparkles } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -192,7 +192,7 @@ export default function LandingPage() {
           price: "$22.00",
           rating: 5,
           reviewCount: "2,130",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg?_wi=1",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg",
           imageAlt: "Gourmet pepperoni pizza with glossy cheese",
         },
         {
@@ -222,7 +222,7 @@ export default function LandingPage() {
           price: "$24.00",
           rating: 4.5,
           reviewCount: "980",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg?_wi=2",
+          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg",
           imageAlt: "Spicy buffalo chicken pizza",
         },
       ]}
@@ -243,7 +243,7 @@ export default function LandingPage() {
           quote: "This place is excellent! The pizza is so very tasty, and the atmosphere feels like a truly nice restaurant. Definitely my new favorite late-night spot.",
           name: "Sarah J.",
           role: "Food Critic",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg?_wi=1",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg",
           imageAlt: "Sarah J. customer review",
         },
         {
@@ -279,7 +279,7 @@ export default function LandingPage() {
           quote: "Hands down, the best pizza in town! Very tasty, excellent quality, and the restaurant is just so nice. It's a must-visit.",
           name: "Jessica L.",
           role: "Designer",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg?_wi=2",
+          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg",
           imageAlt: "Jessica L. customer review",
         },
       ]}
