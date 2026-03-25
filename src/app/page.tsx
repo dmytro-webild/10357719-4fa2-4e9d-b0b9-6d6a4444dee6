@@ -10,7 +10,7 @@ import MetricSplitMediaAbout from '@/components/sections/about/MetricSplitMediaA
 import NavbarStyleApple from '@/components/navbar/NavbarStyleApple/NavbarStyleApple';
 import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import TestimonialCardTen from '@/components/sections/testimonial/TestimonialCardTen';
-import { Cheese, ChefHat, Crop, Flame, Palette, Sparkles } from "lucide-react";
+import { ChefHat, Crop, Flame, Palette, Pizza, Sparkles } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -31,25 +31,15 @@ export default function LandingPage() {
       <NavbarStyleApple
       navItems={[
         {
-          name: "Home",
-          id: "home",
-        },
+          name: "Home",          id: "home"},
         {
-          name: "Menu",
-          id: "menu",
-        },
+          name: "Menu",          id: "menu"},
         {
-          name: "About Us",
-          id: "about",
-        },
+          name: "About Us",          id: "about"},
         {
-          name: "Testimonials",
-          id: "testimonials",
-        },
+          name: "Testimonials",          id: "testimonials"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="U.S.A PIZZA"
     />
@@ -58,19 +48,14 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardScroll
       background={{
-        variant: "radial-gradient",
-      }}
+        variant: "radial-gradient"}}
       title="U.S.A PIZZA: Where Every Slice is a Statement"
       description="Experience the ultimate fusion of urban cool and gourmet indulgence. Bold flavors, rich melted cheese, and a vibe that's undeniably elite."
       buttons={[
         {
-          text: "Explore Menu",
-          href: "#menu",
-        },
+          text: "Explore Menu",          href: "#menu"},
         {
-          text: "Order Now",
-          href: "#contact",
-        },
+          text: "Order Now",          href: "#contact"},
       ]}
       buttonAnimation="slide-up"
       imageSrc="http://img.b2bpic.net/free-photo/neapolitan-spicy-pizza-with-ham-cheese-arugula-basil-tomatoes-pepperoni-pepper-sprayed-with-cheese_78826-2234.jpg"
@@ -85,17 +70,11 @@ export default function LandingPage() {
       description="U.S.A PIZZA isn't just food; it's a lifestyle. Born from the vibrant energy of American streets and perfected with culinary artistry, we craft unforgettable pizza experiences. Join the crowd at our late-night elite hangout, where style meets comfort and every bite is a celebration of flavor."
       metrics={[
         {
-          value: "20+",
-          title: "Signature Pizzas",
-        },
+          value: "20+",          title: "Signature Pizzas"},
         {
-          value: "100%",
-          title: "Quality Ingredients",
-        },
+          value: "100%",          title: "Quality Ingredients"},
         {
-          value: "Est. 2023",
-          title: "Premium Experience",
-        },
+          value: "Est. 2023",          title: "Premium Experience"},
       ]}
       tag="Our Story"
       imageSrc="http://img.b2bpic.net/free-photo/high-angle-woman-standing-talking-phone_23-2148415924.jpg"
@@ -112,62 +91,41 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          id: "1",
-          title: "Rich Melted Cheese",
-          description: "A generous blend of premium cheeses, perfectly melted to achieve that irresistible, glossy texture and a flawless cheese pull every time.",
-          media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/margarita-pizza-eggs-table_140725-3060.jpg",
-            imageAlt: "Close-up of rich, melted cheese on a pizza",
-          },
+          id: "1",          title: "Rich Melted Cheese",          description: "A generous blend of premium cheeses, perfectly melted to achieve that irresistible, glossy texture and a flawless cheese pull every time.",          media: {
+            imageSrc: "http://img.b2bpic.net/free-photo/margarita-pizza-eggs-table_140725-3060.jpg",            imageAlt: "Close-up of rich, melted cheese on a pizza"},
           items: [
             {
-              icon: Cheese,
-              text: "Gourmet Blend",
-            },
+              icon: Pizza,
+              text: "Gourmet Blend"},
             {
               icon: Sparkles,
-              text: "Glossy Perfection",
-            },
+              text: "Glossy Perfection"},
           ],
           reverse: false,
         },
         {
-          id: "2",
-          title: "Perfectly Baked Crust",
-          description: "Crispy on the outside, soft on the inside. Our artisanal crust is baked to golden perfection, offering the ideal balance of chewiness and crunch.",
-          media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/front-view-fresh-bread-baked-tasty-food-dough-bread-bun_140725-26105.jpg",
-            imageAlt: "Close-up of a perfectly baked, golden pizza crust",
-          },
+          id: "2",          title: "Perfectly Baked Crust",          description: "Crispy on the outside, soft on the inside. Our artisanal crust is baked to golden perfection, offering the ideal balance of chewiness and crunch.",          media: {
+            imageSrc: "http://img.b2bpic.net/free-photo/front-view-fresh-bread-baked-tasty-food-dough-bread-bun_140725-26105.jpg",            imageAlt: "Close-up of a perfectly baked, golden pizza crust"},
           items: [
             {
               icon: Flame,
-              text: "Stone-Baked",
-            },
+              text: "Stone-Baked"},
             {
               icon: Crop,
-              text: "Golden Crispy",
-            },
+              text: "Golden Crispy"},
           ],
           reverse: true,
         },
         {
-          id: "3",
-          title: "Bold, Unforgettable Flavors",
-          description: "Each pizza is a symphony of flavors, carefully curated with fresh, high-quality ingredients to deliver a taste sensation that lingers long after the last slice.",
-          media: {
-            imageSrc: "http://img.b2bpic.net/free-photo/view-pizza-dough-with-pepperoni_23-2148601587.jpg",
-            imageAlt: "Vibrant, bold-flavored pizza toppings",
-          },
+          id: "3",          title: "Bold, Unforgettable Flavors",          description: "Each pizza is a symphony of flavors, carefully curated with fresh, high-quality ingredients to deliver a taste sensation that lingers long after the last slice.",          media: {
+            imageSrc: "http://img.b2bpic.net/free-photo/view-pizza-dough-with-pepperoni_23-2148601587.jpg",            imageAlt: "Vibrant, bold-flavored pizza toppings"},
           items: [
             {
               icon: ChefHat,
-              text: "Culinary Artistry",
-            },
+              text: "Culinary Artistry"},
             {
               icon: Palette,
-              text: "Unique Combinations",
-            },
+              text: "Unique Combinations"},
           ],
           reverse: false,
         },
@@ -186,45 +144,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "pizza-1",
-          brand: "U.S.A PIZZA",
-          name: "The Urban Pepperoni",
-          price: "$22.00",
-          rating: 5,
-          reviewCount: "2,130",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg",
-          imageAlt: "Gourmet pepperoni pizza with glossy cheese",
-        },
+          id: "pizza-1",          brand: "U.S.A PIZZA",          name: "The Urban Pepperoni",          price: "$22.00",          rating: 5,
+          reviewCount: "2,130",          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg",          imageAlt: "Gourmet pepperoni pizza with glossy cheese"},
         {
-          id: "pizza-2",
-          brand: "U.S.A PIZZA",
-          name: "The Grand Supreme",
-          price: "$28.00",
-          rating: 5,
-          reviewCount: "1,875",
-          imageSrc: "http://img.b2bpic.net/free-photo/chef-is-cutting-traditional-margarita-pizza-customers-with-special-knife_613910-14078.jpg",
-          imageAlt: "Supreme pizza loaded with fresh toppings",
-        },
+          id: "pizza-2",          brand: "U.S.A PIZZA",          name: "The Grand Supreme",          price: "$28.00",          rating: 5,
+          reviewCount: "1,875",          imageSrc: "http://img.b2bpic.net/free-photo/chef-is-cutting-traditional-margarita-pizza-customers-with-special-knife_613910-14078.jpg",          imageAlt: "Supreme pizza loaded with fresh toppings"},
         {
-          id: "pizza-3",
-          brand: "U.S.A PIZZA",
-          name: "The Classic Margherita",
-          price: "$20.00",
-          rating: 5,
-          reviewCount: "1,520",
-          imageSrc: "http://img.b2bpic.net/free-photo/small-homemade-pizzas-fresh-with-basil_114579-23234.jpg",
-          imageAlt: "Classic Margherita pizza with fresh basil",
-        },
+          id: "pizza-3",          brand: "U.S.A PIZZA",          name: "The Classic Margherita",          price: "$20.00",          rating: 5,
+          reviewCount: "1,520",          imageSrc: "http://img.b2bpic.net/free-photo/small-homemade-pizzas-fresh-with-basil_114579-23234.jpg",          imageAlt: "Classic Margherita pizza with fresh basil"},
         {
-          id: "pizza-4",
-          brand: "U.S.A PIZZA",
-          name: "The Fiery Buffalo",
-          price: "$24.00",
-          rating: 4.5,
-          reviewCount: "980",
-          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg",
-          imageAlt: "Spicy buffalo chicken pizza",
-        },
+          id: "pizza-4",          brand: "U.S.A PIZZA",          name: "The Fiery Buffalo",          price: "$24.00",          rating: 4.5,
+          reviewCount: "980",          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg",          imageAlt: "Spicy buffalo chicken pizza"},
       ]}
       title="Our Signature Slices"
       description="Discover a menu that redefines pizza. From classic American styles to innovative regional favorites, each pizza is a culinary journey designed to impress."
@@ -238,50 +168,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",
-          title: "Absolutely Excellent!",
-          quote: "This place is excellent! The pizza is so very tasty, and the atmosphere feels like a truly nice restaurant. Definitely my new favorite late-night spot.",
-          name: "Sarah J.",
-          role: "Food Critic",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg",
-          imageAlt: "Sarah J. customer review",
-        },
+          id: "1",          title: "Absolutely Excellent!",          quote: "This place is excellent! The pizza is so very tasty, and the atmosphere feels like a truly nice restaurant. Definitely my new favorite late-night spot.",          name: "Sarah J.",          role: "Food Critic",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg",          imageAlt: "Sarah J. customer review"},
         {
-          id: "2",
-          title: "Indulgent & Satisfying",
-          quote: "The most indulgent and satisfying pizza I've had in years. The regional variety in their pizza styles is a game-changer. Excellent service!",
-          name: "Michael T.",
-          role: "Entrepreneur",
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-hands-holds-two-burgers-blurred-background_169016-43765.jpg",
-          imageAlt: "Michael T. customer review",
-        },
+          id: "2",          title: "Indulgent & Satisfying",          quote: "The most indulgent and satisfying pizza I've had in years. The regional variety in their pizza styles is a game-changer. Excellent service!",          name: "Michael T.",          role: "Entrepreneur",          imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-hands-holds-two-burgers-blurred-background_169016-43765.jpg",          imageAlt: "Michael T. customer review"},
         {
-          id: "3",
-          title: "A True Urban Gem",
-          quote: "U.S.A PIZZA is a true urban gem. The food is excellent and the place has such a nice, luxurious vibe. Very tasty, every single time!",
-          name: "Emily R.",
-          role: "Lifestyle Blogger",
-          imageSrc: "http://img.b2bpic.net/free-photo/two-female-friends-gossiping-with-glasses-red-wine-pizzas-showing-images-her-friend-her-social-network-mobile-phone_657921-340.jpg",
-          imageAlt: "Emily R. customer review",
-        },
+          id: "3",          title: "A True Urban Gem",          quote: "U.S.A PIZZA is a true urban gem. The food is excellent and the place has such a nice, luxurious vibe. Very tasty, every single time!",          name: "Emily R.",          role: "Lifestyle Blogger",          imageSrc: "http://img.b2bpic.net/free-photo/two-female-friends-gossiping-with-glasses-red-wine-pizzas-showing-images-her-friend-her-social-network-mobile-phone_657921-340.jpg",          imageAlt: "Emily R. customer review"},
         {
-          id: "4",
-          title: "Unforgettable Flavors",
-          quote: "I appreciate the regional variety – each pizza tells a story. The flavors are bold and unforgettable. A very tasty and excellent experience overall.",
-          name: "David K.",
-          role: "Chef",
-          imageSrc: "http://img.b2bpic.net/free-photo/smiley-colleagues-eating-noodles-break_23-2149390520.jpg",
-          imageAlt: "David K. customer review",
-        },
+          id: "4",          title: "Unforgettable Flavors",          quote: "I appreciate the regional variety – each pizza tells a story. The flavors are bold and unforgettable. A very tasty and excellent experience overall.",          name: "David K.",          role: "Chef",          imageSrc: "http://img.b2bpic.net/free-photo/smiley-colleagues-eating-noodles-break_23-2149390520.jpg",          imageAlt: "David K. customer review"},
         {
-          id: "5",
-          title: "Best Pizza in Town!",
-          quote: "Hands down, the best pizza in town! Very tasty, excellent quality, and the restaurant is just so nice. It's a must-visit.",
-          name: "Jessica L.",
-          role: "Designer",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg",
-          imageAlt: "Jessica L. customer review",
-        },
+          id: "5",          title: "Best Pizza in Town!",          quote: "Hands down, the best pizza in town! Very tasty, excellent quality, and the restaurant is just so nice. It's a must-visit.",          name: "Jessica L.",          role: "Designer",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg",          imageAlt: "Jessica L. customer review"},
       ]}
       title="What Our Elite Guests Say"
       description="Hear from those who've tasted the U.S.A PIZZA experience. Their words speak volumes about our commitment to flavor, atmosphere, and unforgettable indulgence."
@@ -293,8 +188,7 @@ export default function LandingPage() {
       <ContactSplit
       useInvertedBackground={false}
       background={{
-        variant: "radial-gradient",
-      }}
+        variant: "radial-gradient"}}
       tag="Join the Elite"
       title="Experience U.S.A. PIZZA"
       description="Ready for an unforgettable pizza experience? Visit us at our elite late-night hangout, or drop us a line for reservations and inquiries. We're always here to serve the finest slices."
@@ -314,58 +208,35 @@ export default function LandingPage() {
       imageAlt="Stylized urban city night lights"
       columns={[
         {
-          title: "Company",
-          items: [
+          title: "Company",          items: [
             {
-              label: "About Us",
-              href: "#about",
-            },
+              label: "About Us",              href: "#about"},
             {
-              label: "Menu",
-              href: "#menu",
-            },
+              label: "Menu",              href: "#menu"},
             {
-              label: "Testimonials",
-              href: "#testimonials",
-            },
+              label: "Testimonials",              href: "#testimonials"},
             {
-              label: "Contact",
-              href: "#contact",
-            },
+              label: "Contact",              href: "#contact"},
           ],
         },
         {
-          title: "Legal",
-          items: [
+          title: "Legal",          items: [
             {
-              label: "Privacy Policy",
-              href: "#",
-            },
+              label: "Privacy Policy",              href: "#"},
             {
-              label: "Terms of Service",
-              href: "#",
-            },
+              label: "Terms of Service",              href: "#"},
             {
-              label: "Cookie Policy",
-              href: "#",
-            },
+              label: "Cookie Policy",              href: "#"},
           ],
         },
         {
-          title: "Connect",
-          items: [
+          title: "Connect",          items: [
             {
-              label: "Instagram",
-              href: "https://instagram.com",
-            },
+              label: "Instagram",              href: "https://instagram.com"},
             {
-              label: "Facebook",
-              href: "https://facebook.com",
-            },
+              label: "Facebook",              href: "https://facebook.com"},
             {
-              label: "Twitter",
-              href: "https://twitter.com",
-            },
+              label: "Twitter",              href: "https://twitter.com"},
           ],
         },
       ]}
