@@ -145,7 +145,7 @@ export default function LandingPage() {
       products={[
         {
           id: "pizza-1",          brand: "U.S.A PIZZA",          name: "The Urban Pepperoni",          price: "$22.00",          rating: 5,
-          reviewCount: "2,130",          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg",          imageAlt: "Gourmet pepperoni pizza with glossy cheese"},
+          reviewCount: "2,130",          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg?_wi=1",          imageAlt: "Gourmet pepperoni pizza with glossy cheese"},
         {
           id: "pizza-2",          brand: "U.S.A PIZZA",          name: "The Grand Supreme",          price: "$28.00",          rating: 5,
           reviewCount: "1,875",          imageSrc: "http://img.b2bpic.net/free-photo/chef-is-cutting-traditional-margarita-pizza-customers-with-special-knife_613910-14078.jpg",          imageAlt: "Supreme pizza loaded with fresh toppings"},
@@ -154,7 +154,7 @@ export default function LandingPage() {
           reviewCount: "1,520",          imageSrc: "http://img.b2bpic.net/free-photo/small-homemade-pizzas-fresh-with-basil_114579-23234.jpg",          imageAlt: "Classic Margherita pizza with fresh basil"},
         {
           id: "pizza-4",          brand: "U.S.A PIZZA",          name: "The Fiery Buffalo",          price: "$24.00",          rating: 4.5,
-          reviewCount: "980",          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg",          imageAlt: "Spicy buffalo chicken pizza"},
+          reviewCount: "980",          imageSrc: "http://img.b2bpic.net/free-photo/delicious-pizza-indoors_23-2150901113.jpg?_wi=2",          imageAlt: "Spicy buffalo chicken pizza"},
       ]}
       title="Our Signature Slices"
       description="Discover a menu that redefines pizza. From classic American styles to innovative regional favorites, each pizza is a culinary journey designed to impress."
@@ -168,7 +168,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       testimonials={[
         {
-          id: "1",          title: "Absolutely Excellent!",          quote: "This place is excellent! The pizza is so very tasty, and the atmosphere feels like a truly nice restaurant. Definitely my new favorite late-night spot.",          name: "Sarah J.",          role: "Food Critic",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg",          imageAlt: "Sarah J. customer review"},
+          id: "1",          title: "Absolutely Excellent!",          quote: "This place is excellent! The pizza is so very tasty, and the atmosphere feels like a truly nice restaurant. Definitely my new favorite late-night spot.",          name: "Sarah J.",          role: "Food Critic",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg?_wi=1",          imageAlt: "Sarah J. customer review"},
         {
           id: "2",          title: "Indulgent & Satisfying",          quote: "The most indulgent and satisfying pizza I've had in years. The regional variety in their pizza styles is a game-changer. Excellent service!",          name: "Michael T.",          role: "Entrepreneur",          imageSrc: "http://img.b2bpic.net/free-photo/attractive-young-woman-hands-holds-two-burgers-blurred-background_169016-43765.jpg",          imageAlt: "Michael T. customer review"},
         {
@@ -176,7 +176,7 @@ export default function LandingPage() {
         {
           id: "4",          title: "Unforgettable Flavors",          quote: "I appreciate the regional variety – each pizza tells a story. The flavors are bold and unforgettable. A very tasty and excellent experience overall.",          name: "David K.",          role: "Chef",          imageSrc: "http://img.b2bpic.net/free-photo/smiley-colleagues-eating-noodles-break_23-2149390520.jpg",          imageAlt: "David K. customer review"},
         {
-          id: "5",          title: "Best Pizza in Town!",          quote: "Hands down, the best pizza in town! Very tasty, excellent quality, and the restaurant is just so nice. It's a must-visit.",          name: "Jessica L.",          role: "Designer",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg",          imageAlt: "Jessica L. customer review"},
+          id: "5",          title: "Best Pizza in Town!",          quote: "Hands down, the best pizza in town! Very tasty, excellent quality, and the restaurant is just so nice. It's a must-visit.",          name: "Jessica L.",          role: "Designer",          imageSrc: "http://img.b2bpic.net/free-photo/young-woman-eating-salad-cafe_1303-25277.jpg?_wi=2",          imageAlt: "Jessica L. customer review"},
       ]}
       title="What Our Elite Guests Say"
       description="Hear from those who've tasted the U.S.A PIZZA experience. Their words speak volumes about our commitment to flavor, atmosphere, and unforgettable indulgence."
